@@ -80,30 +80,33 @@ Video demonstration: *Coming soon.*
 ### 7. Project Scope
 
 This is a fictional hands-on implementation exercise developed in a SAP SuccessFactors practice environment. All company and employee-related data used in the exercise are fictitious.
-### 8. Visual Evidence
+
+---
+
+## 8. Visual Evidence
 
 The following screenshots document the configuration and validation steps performed in SAP SuccessFactors.
 
-**1. Picklist Configuration**
+### 8.1 Picklist Configuration
 
 Creation of the custom picklist `Solvane Cloud Certifications`, including the certification values.
 
-![Picklist Center](evidence/01-picklist-center.png)
+<img src="evidence/01-picklist-center.png.png" width="800" />
 
-**2. Custom MDF Object Definition**
+### 8.2 Custom MDF Object Definition
 
 Configuration of the custom MDF object `cust_SolvaneTechCertification`.
 
-![MDF Object Definition](evidence/02-mdf-object-definition.png)
+<img src="evidence/02-mdf-object-definition.png.png" width="800" />
 
-**3. MDF Object Fields**
+### 8.3 MDF Object Fields
 
 Definition of the custom fields used to manage employee cloud certifications.
 
-![MDF Object Fields](evidence/03-mdf-object-fields.png)
+<img src="evidence/03-mdf-object-fields.png.png" width="800" />
 
-**4. Final Validation — Manage Data**
+### 8.4 Final Validation — Manage Data
 
 Creation and validation of a certification record using the custom MDF object.
 
-![MDF Validation](evidence/04-mdf-validation.png)
+<img src="evidence/04-mdf-validation.png.png" width="800" />
