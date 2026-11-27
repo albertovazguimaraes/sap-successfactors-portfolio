@@ -75,7 +75,11 @@ The configuration was validated in SAP SuccessFactors by confirming that:
 
 ### 6. Demonstration
 
-Video demonstration: *Coming soon.*
+A practical video walkthrough demonstrating the MDF configuration and validation process in SAP SuccessFactors Employee Central.
+
+▶️ [Watch the video demonstration on YouTube](https://youtu.be/jguMSidy9BM)
+
+**Video visibility:** Unlisted
 
 ### 7. Project Scope
 
