@@ -55,6 +55,8 @@ A practical video demonstration showing the Pay Component configuration and the 
 
 **Video:** [Watch the practical demonstration on YouTube](https://youtu.be/vtqiba8UmN0)
 
+The video provides a complete practical walkthrough of the configuration and import process, including the main steps and validation performed in SAP SuccessFactors.
+
 ## 7. Project Scope
 
 This is an independent practical learning exercise developed in a SAP SuccessFactors training environment using fictional company and business data.
